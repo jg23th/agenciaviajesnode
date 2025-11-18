@@ -1,0 +1,34 @@
+extends ../layout/index
+
+block slider
+    .slider
+        h1 Rio de Janeiro
+        em aventura
+
+block contenido
+    main.container.mt-5
+        h2.text-center.mb-5 Sobre Nosotros
+        .row
+            .col-md-6
+                p Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus inventore excepturi deleniti perferendis debitis quae perspiciatis aperiam in, laborum voluptas qui repudiandae at quas suscipit nam obcaecati enim esse quis.
+
+                p Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur mollitia sit reprehenderit optio minima nobis consectetur cupiditate, repudiandae non ipsam est dolore pariatur qui ipsum veniam totam ullam aut aliquid!
+
+            .col-md-6
+                img(src="/img/inicio_nosotros.jpg", alt="imagen nosotros", class="img-fluid")
+
+        include ../layout/bloque_viajes.pug
+
+    .descuento
+        .container 
+            .row 
+                .col-md-6  
+                    .contenido
+                        h3 5% de Descuento 
+                        p.titulo Viaje a Canada
+                        p.fecha 20 de Marzo de 2025 - 28 de Marzo 2026
+                        p.precio $2,500 USD
+
+    .container        
+        h2.mt-5.text-center Testimoniales 
+        include ../layout/bloque_testimoniales
